@@ -1,0 +1,9 @@
+services:
+  portfolio:
+    build: .
+    container_name: hikmatilla-portfolio
+    restart: unless-stopped
+    ports:
+      # Host'dagi 8080 -> container 80. Cloudflared shu portga ulanadi.
+      # api xizmatingiz 8090'da bo'lgani uchun portfolio'ga 8080 berdik.
+      - "8080:80"
