@@ -1,0 +1,12 @@
+# Muhit o'zgaruvchilari (Cloudflare tunnel tokeni va h.k.)
+.env
+.env.*
+
+# OS / muharrir
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Bog'liqliklar
+node_modules/
